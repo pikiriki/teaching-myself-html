@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML Workshops | Code &amp; Chai</title>
+    <meta name="description" content="Evening HTML workshops on forms and validation.">
+    <style>
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+      }
+      .skip-link:focus {
+        left: 1rem;
+        top: 1rem;
+        background: #FFFFFF;
+        padding: 0.5rem;
+      }
+      :focus-visible {
+        outline: 3px solid #1A5FB4;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+      <p><a href="#"><strong>Code &amp; Chai</strong></a></p>
+      <nav aria-label="Main">
+        <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M1 3 H15 M1 8 H15 M1 13 H15" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          Menu
+        </button>
+        <ul id="menu" hidden>
+          <li><a href="#">Home</a></li>
+          <li><a href="#" aria-current="page">Workshops</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <h1>HTML Workshops</h1>
+      <img src="https://picsum.photos/id/1025/400/250" alt="A pug wrapped in a checked blanket, our workshop mascot" width="400" height="250">
+
+      <h2>Upcoming workshop</h2>
+      <p>Learn forms and validation in one evening.</p>
+      <p><a href="#">See the full workshop schedule</a>.</p>
+
+      <h2>Register</h2>
+      <p>Fields marked with an asterisk (*) are required.</p>
+      <form action="https://httpbin.org/post" method="post">
+        <p>
+          <label for="name">Your name *</label><br>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </p>
+        <p>
+          <label for="email">Email *</label><br>
+          <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-hint">
+          <br><small id="email-hint">We only use this to send your ticket.</small>
+        </p>
+        <p><button type="submit">Register</button></p>
+      </form>
+    </main>
+
+    <footer>
+      <a href="https://github.com/" aria-label="Code &amp; Chai on GitHub">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="11" fill="#333333"/>
+          <path d="M9 8 L5 12 L9 16 M15 8 L19 12 L15 16" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        </svg>
+      </a>
+      <p><small>&copy; 2026 Code &amp; Chai</small></p>
+    </footer>
+
+    <script>
+      const menuButton = document.querySelector("#menu-button");
+      const menu = document.querySelector("#menu");
+
+      menuButton.addEventListener("click", () => {
+        const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isOpen));
+        menu.hidden = isOpen;
+      });
+    </script>
+  </body>
+</html>

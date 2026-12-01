@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog Reader Survey</title>
+  </head>
+  <body>
+    <main>
+      <h1>Blog Reader Survey</h1>
+      <p>Help us improve Code &amp; Chai. It takes about two minutes.</p>
+
+      <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+          <legend>How often do you read the blog?</legend>
+          <input type="radio" id="freq-daily" name="frequency" value="daily">
+          <label for="freq-daily">Every day</label><br>
+          <input type="radio" id="freq-weekly" name="frequency" value="weekly" checked>
+          <label for="freq-weekly">Every week</label><br>
+          <input type="radio" id="freq-rarely" name="frequency" value="rarely">
+          <label for="freq-rarely">Rarely</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Which topics do you want more of? (Choose any)</legend>
+          <input type="checkbox" id="topic-html" name="topics" value="html" checked>
+          <label for="topic-html">HTML</label><br>
+          <input type="checkbox" id="topic-css" name="topics" value="css">
+          <label for="topic-css">CSS</label><br>
+          <input type="checkbox" id="topic-js" name="topics" value="javascript">
+          <label for="topic-js">JavaScript</label><br>
+          <input type="checkbox" id="topic-a11y" name="topics" value="accessibility">
+          <label for="topic-a11y">Accessibility</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>About you</legend>
+          <p>
+            <label for="country">Country</label><br>
+            <select id="country" name="country">
+              <option value="">Choose a country</option>
+              <optgroup label="Asia">
+                <option value="bd">Bangladesh</option>
+                <option value="in" selected>India</option>
+                <option value="jp">Japan</option>
+              </optgroup>
+              <optgroup label="Europe">
+                <option value="fr">France</option>
+                <option value="de">Germany</option>
+              </optgroup>
+              <option value="other">Somewhere else</option>
+            </select>
+          </p>
+          <p>
+            <label for="devices">Devices you read on (hold Cmd to choose several)</label><br>
+            <select id="devices" name="devices" multiple size="3">
+              <option value="phone">Phone</option>
+              <option value="tablet">Tablet</option>
+              <option value="laptop">Laptop</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Anything else?</legend>
+          <label for="comments">Comments</label><br>
+          <textarea id="comments" name="comments" rows="5" cols="40">I would love a post about...</textarea>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">Send me the monthly newsletter</label>
+        </p>
+
+        <p><button type="submit">Submit survey</button></p>
+      </form>
+    </main>
+  </body>
+</html>

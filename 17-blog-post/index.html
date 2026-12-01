@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Why Semantic HTML Matters - Code &amp; Chai</title>
+  </head>
+  <body>
+    <header>
+      <p><a href="../16-blog-homepage/index.html"><strong>Code &amp; Chai</strong></a></p>
+      <nav>
+        <ul>
+          <li><a href="../16-blog-homepage/index.html">Home</a></li>
+          <li><a href="../16-blog-homepage/index.html#latest">Latest posts</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <header>
+          <h1>Why Semantic HTML Matters</h1>
+          <p>By Code &amp; Chai, posted <time datetime="2026-11-28">28 November 2026</time></p>
+        </header>
+
+        <p>
+          A page built only from generic boxes can look perfect and still be
+          hard to use. Semantic elements tell browsers what each part of the page <em>is</em>.
+        </p>
+
+        <section>
+          <h2>Who reads your HTML?</h2>
+          <p>Three audiences read your HTML, and only one of them can see the page:</p>
+          <ul>
+            <li>People using screen readers</li>
+            <li>Search engines</li>
+            <li>Other developers, including future you</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Three easy wins</h2>
+          <ol>
+            <li>Use one <code>&lt;h1&gt;</code> and never skip heading levels.</li>
+            <li>Use real lists for groups of items.</li>
+            <li>Mark up page regions with landmark elements.</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>Comments</h2>
+
+          <article>
+            <header>
+              <h3>Asha</h3>
+              <p><time datetime="2026-11-29">29 November 2026</time></p>
+            </header>
+            <p>This finally explained why my screen reader skipped my whole menu!</p>
+          </article>
+
+          <article>
+            <header>
+              <h3>Ravi</h3>
+              <p><time datetime="2026-11-30">30 November 2026</time></p>
+            </header>
+            <p>Great post. Please write about forms next.</p>
+          </article>
+        </section>
+
+        <footer>
+          <p>Tags: <a href="#">HTML</a>, <a href="#">Accessibility</a></p>
+          <address>
+            Questions about this post? Email the author at
+            <a href="mailto:hello@example.com">hello@example.com</a>.
+          </address>
+        </footer>
+      </article>
+
+      <aside>
+        <h2>Related posts</h2>
+        <ul>
+          <li><a href="../09-pet-photos/index.html">Writing good alt text</a></li>
+          <li><a href="../15-report-card/index.html">Tables are harder than they look</a></li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer>
+      <p><small>&copy; 2026 Code &amp; Chai</small></p>
+    </footer>
+  </body>
+</html>

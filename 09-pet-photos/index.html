@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Pet Photos</title>
+  </head>
+  <body>
+    <h1>Pet Photos</h1>
+
+    <h2>A local image</h2>
+    <p>This file is stored in the images folder of this project.</p>
+    <img src="images/puppy.jpg" alt="A black Labrador puppy sitting on wooden boards, looking up at the camera" width="600" height="400">
+
+    <h2>An image from another website</h2>
+    <p>This image is loaded from picsum.photos using an absolute URL.</p>
+    <img src="https://picsum.photos/id/1025/600/400" alt="A pug wrapped in a checked blanket, sitting on a forest path" width="600" height="400">
+
+    <h2>A smaller copy of the same image</h2>
+    <p>
+      <img src="images/puppy.jpg" alt="Small photo of the black Labrador puppy" width="150" height="100">
+      Images are inline, so they can sit next to text like this.
+    </p>
+
+    <h2>An image that is also a link</h2>
+    <p>
+      <a href="https://picsum.photos/">
+        <img src="https://picsum.photos/id/1025/150/100" alt="Visit Picsum, the free photo service" width="150" height="100">
+      </a>
+    </p>
+
+    <h2>A broken image</h2>
+    <p>This file does not exist, so the browser shows the alt text instead.</p>
+    <img src="images/kitten.jpg" alt="A grey kitten playing with a ball of wool" width="300" height="200">
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Terminal Basics for Web Developers</title>
+  </head>
+  <body>
+    <h1>Terminal Basics for Web Developers</h1>
+
+    <h2>1. Open the terminal</h2>
+    <p>Press <kbd>Cmd</kbd> + <kbd>Space</kbd>, type <kbd>Terminal</kbd>, and press <kbd>Enter</kbd>.</p>
+
+    <h2>2. Make a project folder</h2>
+    <p>Type these commands, pressing <kbd>Enter</kbd> after each one:</p>
+    <pre><code>mkdir my-site
+cd my-site
+touch index.html</code></pre>
+    <p>The <code>mkdir</code> command makes a directory, and <code>touch</code> creates an empty file.</p>
+
+    <h2>3. Check where you are</h2>
+    <pre><code>pwd</code></pre>
+    <p>The terminal replies with something like:</p>
+    <pre><samp>/Users/yourname/my-site</samp></pre>
+
+    <h2>4. Write your first page</h2>
+    <p>Open <code>index.html</code> in your editor and type:</p>
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Site&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello &amp; welcome!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+    <h2>5. Open it in the browser</h2>
+    <pre><code>open index.html</code></pre>
+    <p>If you mistype the file name, you will see an error like:</p>
+    <pre><samp>The file /Users/yourname/my-site/indx.html does not exist.</samp></pre>
+
+    <h2>6. A bit of maths</h2>
+    <p>The area of a rectangle is <var>w</var> &times; <var>h</var>, where <var>w</var> is the width and <var>h</var> is the height.</p>
+
+    <h2>Shortcut summary</h2>
+    <ul>
+      <li>Copy: <kbd><kbd>Cmd</kbd> + <kbd>C</kbd></kbd></li>
+      <li>Paste: <kbd><kbd>Cmd</kbd> + <kbd>V</kbd></kbd></li>
+      <li>Stop a running command: <kbd><kbd>Ctrl</kbd> + <kbd>C</kbd></kbd></li>
+      <li>Repeat the last command: press <kbd>&uarr;</kbd>, then <kbd>Enter</kbd></li>
+    </ul>
+  </body>
+</html>

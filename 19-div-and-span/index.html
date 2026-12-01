@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Div and Span - The Right Way</title>
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header>
+        <p><a href="#"><strong>Code &amp; Chai</strong></a></p>
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Posts</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <article>
+          <h1>Why Semantic HTML Matters</h1>
+          <p><time datetime="2026-11-28">28 November 2026</time></p>
+          <p>A page built only from generic boxes can look perfect and still be hard to use.</p>
+
+          <h2>Three easy wins</h2>
+          <ol>
+            <li>Use one main heading.</li>
+            <li>Use real lists.</li>
+            <li>Use landmark elements.</li>
+          </ol>
+
+          <h2>Words from other languages</h2>
+          <p>
+            Every good post ends with a cup of chai, or as they say in Bengali,
+            <span lang="bn">এক কাপ চা</span>. In French, a coffee break is a
+            <span lang="fr">pause-café</span>.
+          </p>
+
+          <h2>Reading stats</h2>
+          <p>This post takes <span class="reading-time">3 minutes</span> to read.</p>
+
+          <h2>Post details</h2>
+          <dl>
+            <div class="detail">
+              <dt>Author</dt>
+              <dd>Code &amp; Chai</dd>
+            </div>
+            <div class="detail">
+              <dt>Category</dt>
+              <dd>HTML</dd>
+            </div>
+          </dl>
+
+          <div class="card-grid">
+            <div class="card">
+              <h3>Next post</h3>
+              <p><a href="../18-photo-gallery/index.html">Building a photo gallery</a></p>
+            </div>
+            <div class="card">
+              <h3>Previous post</h3>
+              <p><a href="../17-blog-post/index.html">Structuring a blog post</a></p>
+            </div>
+          </div>
+        </article>
+      </main>
+
+      <footer>
+        <p><small>&copy; 2026 Code &amp; Chai</small></p>
+      </footer>
+    </div>
+  </body>
+</html>

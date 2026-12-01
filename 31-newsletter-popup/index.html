@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Popups Without JavaScript</title>
+  </head>
+  <body>
+    <main>
+      <h1>Popups Without JavaScript</h1>
+
+      <section>
+        <h2>1. A popover tip</h2>
+        <p>
+          Every project has a README.
+          <button popovertarget="readme-tip">What is a README?</button>
+        </p>
+        <div id="readme-tip" popover>
+          <p>A README is a text file that explains a project: what it is and how to use it.</p>
+          <button popovertarget="readme-tip" popovertargetaction="hide">Got it</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. A manual popover</h2>
+        <p><button popovertarget="saved-message" popovertargetaction="show">Save progress</button></p>
+        <div id="saved-message" popover="manual">
+          <p>Your progress was saved. This message stays until you close it.</p>
+          <button popovertarget="saved-message" popovertargetaction="hide">Close</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>3. A modal newsletter dialog</h2>
+        <p><button command="show-modal" commandfor="newsletter">Join the newsletter</button></p>
+
+        <dialog id="newsletter">
+          <h2>Get one HTML tip a week</h2>
+          <p>No spam. Unsubscribe any time.</p>
+          <form action="https://httpbin.org/post" method="post">
+            <p>
+              <label for="news-email">Email</label><br>
+              <input type="email" id="news-email" name="email" required autocomplete="email">
+            </p>
+            <p>
+              <button type="submit">Subscribe</button>
+              <button type="submit" formmethod="dialog" formnovalidate>No thanks</button>
+            </p>
+          </form>
+        </dialog>
+      </section>
+
+      <section>
+        <h2>4. A dialog closed with method="dialog"</h2>
+        <p><button command="show-modal" commandfor="confirm-delete">Delete my notes</button></p>
+
+        <dialog id="confirm-delete">
+          <p>Are you sure you want to delete all your notes?</p>
+          <form method="dialog">
+            <button value="cancel" autofocus>Cancel</button>
+            <button value="delete">Delete</button>
+          </form>
+        </dialog>
+      </section>
+
+      <section>
+        <h2>5. A non-modal dialog that is open on page load</h2>
+        <dialog open>
+          <p>Welcome! This dialog does not block the rest of the page.</p>
+          <form method="dialog">
+            <button>Close</button>
+          </form>
+        </dialog>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dino Sounds - A Tiny Podcast</title>
+  </head>
+  <body>
+    <main>
+      <h1>Dino Sounds</h1>
+      <p>A tiny podcast about the noises dinosaurs might have made.</p>
+
+      <section>
+        <h2>Latest episodes</h2>
+        <ol reversed>
+          <li>
+            <article>
+              <h3>Episode 3: The Big Roar</h3>
+              <p>Released <time datetime="2026-11-30">30 November 2026</time></p>
+              <audio controls preload="metadata">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+                <p>
+                  Your browser cannot play this audio.
+                  <a href="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3">Download the episode</a> instead.
+                </p>
+              </audio>
+              <h4>Transcript</h4>
+              <p>[A loud, deep dinosaur roar]</p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Episode 2: Roar on Repeat</h3>
+              <p>The same roar, playing in a loop until you press pause.</p>
+              <audio controls loop preload="none" src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"></audio>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Episode 1: The Silent Start</h3>
+              <p>The roar again, but it starts muted. Unmute it with the controls.</p>
+              <audio controls muted preload="none" src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"></audio>
+            </article>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p><small>Audio sample from MDN Web Docs (CC0).</small></p>
+    </footer>
+  </body>
+</html>

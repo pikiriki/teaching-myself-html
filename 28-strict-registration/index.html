@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workshop Registration</title>
+  </head>
+  <body>
+    <main>
+      <h1>HTML Workshop Registration</h1>
+      <p>Fields marked with * are required.</p>
+
+      <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+          <legend>Your details</legend>
+          <p>
+            <label for="full-name">Full name *</label><br>
+            <input type="text" id="full-name" name="name" required autocomplete="name" placeholder="e.g. Asha Roy">
+          </p>
+          <p>
+            <label for="email">Email *</label><br>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </p>
+          <p>
+            <label for="username">Username * (3 to 16 lowercase letters, numbers or _)</label><br>
+            <input type="text" id="username" name="username" required pattern="[a-z0-9_]{3,16}" autocomplete="username" title="3 to 16 lowercase letters, numbers or underscores">
+          </p>
+          <p>
+            <label for="password">Password * (at least 8 characters)</label><br>
+            <input type="password" id="password" name="password" required minlength="8" autocomplete="new-password">
+          </p>
+          <p>
+            <label for="pin">Postal PIN code (6 digits)</label><br>
+            <input type="text" id="pin" name="pin" pattern="[0-9]{6}" inputmode="numeric" autocomplete="postal-code" maxlength="6">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Workshop *</legend>
+          <p>
+            <label for="seats">Number of seats (1 to 4)</label><br>
+            <input type="number" id="seats" name="seats" required min="1" max="4" value="1">
+          </p>
+          <p>
+            <label for="date">Date (December 2026 only)</label><br>
+            <input type="date" id="date" name="date" required min="2026-12-01" max="2026-12-31">
+          </p>
+          <p>
+            <label for="level">Your level</label><br>
+            <select id="level" name="level" required>
+              <option value="">Choose your level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Plan</legend>
+          <p>
+            <label for="plan">Plan</label><br>
+            <input type="text" id="plan" name="plan" value="Free" readonly>
+          </p>
+          <p>
+            <label for="referral">Referral code (coming soon)</label><br>
+            <input type="text" id="referral" name="referral" disabled>
+          </p>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="terms" name="terms" value="accepted" required>
+          <label for="terms">I agree to the workshop rules *</label>
+        </p>
+
+        <p>
+          <button type="submit">Register</button>
+          <button type="submit" formnovalidate>Save draft (skip checks)</button>
+        </p>
+      </form>
+    </main>
+  </body>
+</html>

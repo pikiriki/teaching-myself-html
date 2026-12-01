@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A Day at the San Diego Zoo</title>
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>A Day at the San Diego Zoo</h1>
+        <p>The zoo sits inside Balboa Park in San Diego, California.</p>
+
+        <section>
+          <h2>Where it is</h2>
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-117.1600%2C32.7300%2C-117.1400%2C32.7420&amp;layer=mapnik&amp;marker=32.7353%2C-117.1490"
+            title="Map showing the San Diego Zoo in Balboa Park"
+            width="600" height="400"
+            loading="lazy">
+          </iframe>
+          <p>
+            <a href="https://www.openstreetmap.org/?mlat=32.7353&amp;mlon=-117.1490#map=16/32.7353/-117.1490">View a larger map</a>
+          </p>
+        </section>
+
+        <section>
+          <h2>A famous video from this zoo</h2>
+          <p>
+            <q>Me at the zoo</q> was the first video ever uploaded to YouTube,
+            on <time datetime="2005-04-23">23 April 2005</time>. It was filmed at the San Diego Zoo.
+          </p>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/jNQXAC9IVRw"
+            title="YouTube video: Me at the zoo"
+            width="560" height="315"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin"
+            loading="lazy">
+          </iframe>
+        </section>
+
+        <section>
+          <h2>A sandboxed page</h2>
+          <p>This frame shows Project 10 with the sandbox switched on, so it gets very few permissions.</p>
+          <iframe
+            src="../10-lists/index.html"
+            title="Project 10: shopping and to-do lists"
+            width="600" height="300"
+            sandbox>
+          </iframe>
+        </section>
+
+        <section>
+          <h2>A frame written inline</h2>
+          <iframe
+            srcdoc="&lt;h1&gt;Hello from srcdoc&lt;/h1&gt;&lt;p&gt;This page was written inside an attribute.&lt;/p&gt;"
+            title="A tiny inline example page"
+            width="600" height="150">
+          </iframe>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

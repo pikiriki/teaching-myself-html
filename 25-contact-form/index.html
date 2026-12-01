@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us</title>
+  </head>
+  <body>
+    <main>
+      <h1>Contact Us</h1>
+
+      <section>
+        <h2>Send a message (POST)</h2>
+        <form action="https://httpbin.org/post" method="post">
+          <p>
+            <label for="full-name">Your name</label><br>
+            <input type="text" id="full-name" name="name">
+          </p>
+          <p>
+            <label for="subject">Subject</label><br>
+            <input type="text" id="subject" name="subject" value="Question about the blog">
+          </p>
+          <p>
+            <label>
+              Where did you hear about us?<br>
+              <input type="text" name="source">
+            </label>
+          </p>
+          <p>
+            <button type="submit">Send message</button>
+            <button type="reset">Clear form</button>
+          </p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Search the blog (GET)</h2>
+        <form action="https://httpbin.org/get" method="get">
+          <label for="search">Search for</label>
+          <input type="text" id="search" name="q">
+          <button>Search</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

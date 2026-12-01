@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Logo and Icons with SVG</title>
+  </head>
+  <body>
+    <main>
+      <h1>Logo and Icons with SVG</h1>
+
+      <section>
+        <h2>1. The basic shapes</h2>
+        <svg width="500" height="120" viewBox="0 0 500 120">
+          <title>The six basic SVG shapes</title>
+          <rect x="10" y="10" width="80" height="80" fill="#3498DB"/>
+          <rect x="105" y="10" width="80" height="80" rx="15" fill="#2ECC71"/>
+          <circle cx="240" cy="50" r="40" fill="#E74C3C"/>
+          <ellipse cx="340" cy="50" rx="50" ry="25" fill="#9B59B6"/>
+          <line x1="400" y1="10" x2="490" y2="90" stroke="#333333" stroke-width="4"/>
+          <polygon points="20,115 50,95 80,115" fill="#F1C40F"/>
+        </svg>
+      </section>
+
+      <section>
+        <h2>2. Fill and stroke</h2>
+        <svg width="300" height="100" viewBox="0 0 300 100">
+          <title>A filled circle, an outlined circle, and a circle with both</title>
+          <circle cx="50" cy="50" r="35" fill="#E67E22"/>
+          <circle cx="150" cy="50" r="35" fill="none" stroke="#E67E22" stroke-width="6"/>
+          <circle cx="250" cy="50" r="35" fill="#F9E79F" stroke="#E67E22" stroke-width="6" stroke-dasharray="10 5"/>
+        </svg>
+      </section>
+
+      <section>
+        <h2>3. Paths: drawing anything</h2>
+        <svg width="200" height="200" viewBox="0 0 200 200">
+          <title>A heart drawn with a path</title>
+          <path d="M100 170 L30 100 C0 70 30 20 70 40 C85 47 95 60 100 70 C105 60 115 47 130 40 C170 20 200 70 170 100 Z" fill="#E74C3C"/>
+        </svg>
+      </section>
+
+      <section>
+        <h2>4. The logo, drawn inline</h2>
+        <svg width="200" height="210" viewBox="0 0 200 210">
+          <title>Code &amp; Chai logo</title>
+          <path d="M80 65 C70 50 90 40 80 25" fill="none" stroke="#999999" stroke-width="5" stroke-linecap="round"/>
+          <path d="M100 65 C90 50 110 40 100 25" fill="none" stroke="#999999" stroke-width="5" stroke-linecap="round"/>
+          <path d="M120 65 C110 50 130 40 120 25" fill="none" stroke="#999999" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="100" cy="163" rx="70" ry="10" fill="#8B5E3C"/>
+          <path d="M155 92 C185 92 185 128 150 132" fill="none" stroke="#D35400" stroke-width="8"/>
+          <path d="M45 80 H155 V115 A55 40 0 0 1 45 115 Z" fill="#E67E22"/>
+          <ellipse cx="100" cy="80" rx="55" ry="8" fill="#C68B59"/>
+          <text x="100" y="125" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#FFFFFF">&lt;/&gt;</text>
+          <text x="100" y="200" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#333333">Code &amp; Chai</text>
+        </svg>
+      </section>
+
+      <section>
+        <h2>5. The same logo as an image file</h2>
+        <p>
+          <img src="logo.svg" alt="Code &amp; Chai" width="100" height="105">
+          <img src="logo.svg" alt="Code &amp; Chai" width="400" height="420">
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Small icons</h2>
+        <ul>
+          <li>
+            <svg width="24" height="24" viewBox="0 0 24 24">
+              <title>Home</title>
+              <path d="M3 11 L12 3 L21 11 V21 H15 V15 H9 V21 H3 Z" fill="none" stroke="#333333" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <a href="../16-blog-homepage/index.html">Blog home</a>
+          </li>
+          <li>
+            <svg width="24" height="24" viewBox="0 0 24 24">
+              <title>Star</title>
+              <polygon points="12,2 15,9 22,9 16.5,13.5 18.5,21 12,16.5 5.5,21 7.5,13.5 2,9 9,9" fill="#F1C40F"/>
+            </svg>
+            Favorite project
+          </li>
+          <li>
+            <svg width="24" height="24" viewBox="0 0 24 24">
+              <title>Done</title>
+              <circle cx="12" cy="12" r="10" fill="#2ECC71"/>
+              <polyline points="7,12 10.5,15.5 17,9" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Project 24 complete
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

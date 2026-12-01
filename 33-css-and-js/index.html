@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Connecting CSS and JavaScript</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+      .highlight {
+        background: #FFF3CD;
+        padding: 0.5rem;
+      }
+    </style>
+
+    <script>
+      console.log("1. Inline script in <head>: the button exists?", document.querySelector("#greet-button") !== null);
+    </script>
+
+    <script src="main.js" defer></script>
+    <script src="analytics.js" async></script>
+    <script src="module.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Connecting CSS and JavaScript</h1>
+    </header>
+
+    <main>
+      <section>
+        <h2>Styled by an external stylesheet</h2>
+        <p>The colours, fonts and layout of this page come from <code>style.css</code>.</p>
+      </section>
+
+      <section>
+        <h2>Styled by a style element</h2>
+        <p class="highlight">This yellow box comes from the <code>&lt;style&gt;</code> element in the head.</p>
+      </section>
+
+      <section>
+        <h2>Styled by a style attribute</h2>
+        <p style="color: #C0392B; font-weight: bold;">This red text comes from a <code>style</code> attribute.</p>
+      </section>
+
+      <section>
+        <h2>Made interactive by JavaScript</h2>
+        <button type="button" id="greet-button">Say hello</button>
+        <p id="greeting">Nothing has happened yet.</p>
+        <noscript>
+          <p>JavaScript is turned off, so the button above will not work.</p>
+        </noscript>
+      </section>
+
+      <section>
+        <h2>Load order</h2>
+        <p>Open DevTools (<kbd><kbd>Cmd</kbd> + <kbd>Option</kbd> + <kbd>J</kbd></kbd>) and read the numbered messages in the Console.</p>
+      </section>
+    </main>
+  </body>
+</html>

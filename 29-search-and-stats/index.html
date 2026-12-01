@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Search and Stats Widgets</title>
+  </head>
+  <body>
+    <main>
+      <h1>Search and Stats Widgets</h1>
+
+      <section>
+        <h2>City search with suggestions</h2>
+        <form action="https://httpbin.org/get" method="get">
+          <label for="city">City</label>
+          <input type="text" id="city" name="city" list="cities" autocomplete="off">
+          <datalist id="cities">
+            <option value="Kolkata"></option>
+            <option value="Kochi"></option>
+            <option value="Kohima"></option>
+            <option value="Delhi"></option>
+            <option value="Dhaka"></option>
+            <option value="Mumbai"></option>
+          </datalist>
+          <button>Search</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Volume slider with suggested marks</h2>
+        <label for="volume">Volume</label>
+        <input type="range" id="volume" min="0" max="100" step="5" list="volume-marks">
+        <datalist id="volume-marks">
+          <option value="0"></option>
+          <option value="50"></option>
+          <option value="100"></option>
+        </datalist>
+      </section>
+
+      <section>
+        <h2>Ticket calculator</h2>
+        <form oninput="total.value = Number(tickets.value) * 250">
+          <label for="tickets">Tickets at &#8377;250 each</label>
+          <input type="number" id="tickets" name="tickets" min="0" max="10" value="2">
+          <p>Total: &#8377;<output name="total" for="tickets">500</output></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Progress: how far through a task</h2>
+        <p>
+          <label for="roadmap-progress">HTML roadmap progress</label><br>
+          <progress id="roadmap-progress" max="36" value="29">29 of 36 projects</progress>
+          29 of 36 projects done
+        </p>
+        <p>
+          <label for="loading">Loading (unknown time left)</label><br>
+          <progress id="loading">Loading...</progress>
+        </p>
+      </section>
+
+      <section>
+        <h2>Meter: a measurement within a known range</h2>
+        <p>
+          <label for="disk">Disk space used</label><br>
+          <meter id="disk" min="0" max="100" low="70" high="90" optimum="0" value="45">45%</meter> 45%
+        </p>
+        <p>
+          <label for="disk-full">Disk space used (almost full)</label><br>
+          <meter id="disk-full" min="0" max="100" low="70" high="90" optimum="0" value="95">95%</meter> 95%
+        </p>
+        <p>
+          <label for="battery">Battery</label><br>
+          <meter id="battery" min="0" max="100" low="20" high="80" optimum="100" value="15">15%</meter> 15%
+        </p>
+        <p>
+          <label for="profile">Profile completeness</label><br>
+          <meter id="profile" value="0.6">60%</meter> 60%
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

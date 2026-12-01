@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shop | Code &amp; Chai</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>The <span translate="no">Code &amp; Chai</span> Shop</h1>
+
+      <section>
+        <h2>Filter</h2>
+        <p>
+          <button type="button" data-filter="all">All</button>
+          <button type="button" data-filter="tea">Tea</button>
+          <button type="button" data-filter="stationery">Stationery</button>
+          <button type="button" title="Show only products under &#8377;300" data-filter="cheap">Under &#8377;300</button>
+        </p>
+      </section>
+
+      <section>
+        <h2>Products</h2>
+        <ul id="product-list"></ul>
+
+        <template id="product-card">
+          <li>
+            <article draggable="true">
+              <h3 class="product-name"></h3>
+              <p class="product-category"></p>
+              <p>Price: &#8377;<span class="product-price"></span></p>
+            </article>
+          </li>
+        </template>
+      </section>
+
+      <section>
+        <h2>Wishlist</h2>
+        <p>Drag a product here.</p>
+        <ul id="wishlist" data-count="0"></ul>
+      </section>
+
+      <section>
+        <h2>Your notes</h2>
+        <p>Click the box below and type. It is editable, and spelling is checked.</p>
+        <div id="notes" contenteditable="true" spellcheck="true">Remember to buy chai for the weekend.</div>
+      </section>
+
+      <section inert>
+        <h2>Coming soon (not interactive yet)</h2>
+        <p><a href="#">Gift cards</a></p>
+        <button type="button">Notify me</button>
+      </section>
+
+      <p id="secret-offer" hidden>You found the hidden offer: 10% off with code HTML35.</p>
+    </main>
+  </body>
+</html>
